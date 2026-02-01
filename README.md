@@ -73,6 +73,6 @@ Contributing
 
 Contributions are welcome!
 
-Make sure .env or any sensitive files are never committed.
+
 
 
